@@ -1,0 +1,17 @@
+{
+  "name": "fnb-cafe-bakery-launch-budget",
+  "displayName": "Lập dự toán vốn đầu tư (CapEx) và điểm hòa vốn mở quán Cafe - Bánh ngọt",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/fnb-cafe-bakery-launch-budget",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Lập dự toán vốn đầu tư (CapEx) và điểm hòa vốn mở quán Cafe - Bánh ngọt - Lập bảng dự toán chi tiết tổng mức đầu tư ban đầu (CapEx) để mở quán Cafe - Bánh | AI Skill F&B & Lưu trú",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill fnb-cafe-bakery-launch-budget cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho fnb-cafe-bakery-launch-budget"
+  ]
+}
